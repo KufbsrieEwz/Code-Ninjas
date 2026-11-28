@@ -55,8 +55,6 @@
 ||pagead2.googlesyndication.com^
 ||www.googletagmanager.com^
 ||joinhomebase.com^
-||chatgpt.com^
-||openai.com^
 ||www.msftconnecttest.com^
 ||dns.msftncsi.com^
 ||inference.location.live.net^
