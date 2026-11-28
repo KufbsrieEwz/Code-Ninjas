@@ -57,3 +57,8 @@
 ||joinhomebase.com^
 ||chatgpt.com^
 ||openai.com^
+||www.msftconnecttest.com^
+||dns.msftncsi.com^
+||inference.location.live.net^
+||client.wns.windows.com^
+||accounts.google.com^
